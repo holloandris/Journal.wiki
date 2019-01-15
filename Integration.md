@@ -1,4 +1,4 @@
-## Cocoapods
+# Cocoapods
 
 Update your Podfile similarly:
 
@@ -12,7 +12,7 @@ target 'SampleTarget' do
 end
 ```
 
-## Carthage
+# Carthage
 
 Add to your Cartfile:
 
